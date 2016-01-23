@@ -22,3 +22,10 @@ mymodule/
 The folders itself define their purpose. However all your controller codes has to be in the controller folder, and the model folder has to reside in model folder, and what ever is relevant to the views has to be in view. 
 Your template files to render contents are written in liquid template language, and will be sitting in themes/templates folder. Also if there are any assets like images, css files etc these can sit in the themes folder as well. 
 
+## Manifests 
+
+The framework keeps manifest caches of the classes in order to load them on the application run. After you define any classes you may want to make sure to call the application with a param named build 
+
+http://mysite.com?build
+
+When the framework see the build variable it will update all its caches. 
