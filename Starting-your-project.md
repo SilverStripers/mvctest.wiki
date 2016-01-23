@@ -12,11 +12,12 @@ First your project has to be split into smaller modules. A module is a collectio
 
 Modules have a folder pattern like the following: 
 
-
+```
 mymodule/
  /controller
  /model
  /view 
+```
 
 The folders itself define their purpose. However all your controller codes has to be in the controller folder, and the model folder has to reside in model folder, and what ever is relevant to the views has to be in view. 
 Your template files to render contents are written in liquid template language, and will be sitting in themes/templates folder. Also if there are any assets like images, css files etc these can sit in the themes folder as well. 
