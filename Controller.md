@@ -21,8 +21,7 @@ class HomePageController extends PageController {
 
 If you create a data record in the database for the HomePage when rendering that record the system will use the HomePageController class. Views will be specific for the controllers. EG: when rendering the HomePageController the system will look for HomePageController.tpl file, failing that it will look for Page.tpl.
 
-Views are more describe on the View wiki page. 
-
+Please refer View wiki page for more details on Views. 
 ## Adding actions 
 
 Adding an action for a controller is simple as defining a method. 
