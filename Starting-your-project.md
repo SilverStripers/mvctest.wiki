@@ -28,4 +28,4 @@ The framework keeps manifest caches of the classes in order to load them on the 
 
 http://mysite.com?build
 
-When the framework see the build variable it will update all its caches, and you dont have to worry about requiring / including your PHP files. 
+When the framework see the build variable it will update all its caches, and you do not have to worry about requiring / including your PHP files. 
