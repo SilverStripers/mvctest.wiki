@@ -51,4 +51,4 @@ Once you make your classes you have to rebuild the class manifest, this is done 
 
 If you want to scaffold the database (add / change database fields), you will have to run the build controller. Define the model objects, and run http://mysite.com/build?regenerate=1
 
- 
+This article explains more on how to start coding https://github.com/SilverStripers/mvctest/wiki/Starting-your-project  
