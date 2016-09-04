@@ -2,8 +2,17 @@ Controller is the base class which handles the requests to the applications. The
 
 ## Controller
 
-Each controller can be directly called by calling its name from the URL. http://mysite.com/Build calls the Build controller. Which scaffolds the database for you. Likewise you can call any controller class by calling the URL directly. However if you'd like to associate your controller with a data record you must define a model class which extends from Page. And then a controller for that class. See the example below. 
+If you want to have controller which really doesn't bind to any data, like the build controller, you will have to define routes.
 
+```
+Router::add_route('build', 'BuildController');
+```
+
+The above adds a route to the system and any request which comes up to a URL called build in the site get's redirected to that. 
+
+
+
+If you want to bind your controller with a model like the *Page* you will need to define both the model class and the Controller class, See the example below. With this once you add data to the system it will retrieve the page's classname and then will use the correct controller class. However it is really important that you follow the convention to name the Model and the Controller classes. 
 
 ```
 
