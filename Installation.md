@@ -8,16 +8,34 @@
 
 ## Installation
 
-In order to install the framework, clone the git repo to your DOCROOT folder. CD to the DOCROOT. Run composer update to install the dependency modules. Configure the database details. And you will be able to start using the framework. 
+Follow these steps to install this framework. 
+
+1. Clone or [download source](https://github.com/SilverStripers/mvctest/archive/master.zip).
+2. Place it in a folder of the web route.
+3. Open a terminal window (if windows the Command Line)
+4. CD in to the folder you extracted the codes
+5. Run [composer](https://getcomposer.org/). (If you are not familiar with composer try this [link](https://getcomposer.org/doc/00-intro.md))
+6. Make the db.php file, duplicate db.sample.php, and enter the details. 
+7. Run build http://mysite.com/path/build?regenerate=1
+
+Thats all you have to do to install the framework.
 
 ## Configurations 
 
-DB configs are stored in a YAML file named db.yml. 
+The database configurations are stored in db.php file.
+
+The generic file looks like this 
 
 ```
-   Database:
-     host: 'localhost'
-     user: 'root'
-     password: 'root'
-     db: ''
+<?php
+
+return array(
+	"host"			=> "localhost",
+	"username"		=> "root",
+	"password"		=> "root",
+	"database"		=> "mvctest"
+);
 ```
+
+If you want to store any other configs you can use the config.yml file. Any global configs like Base URL, etc.
+
