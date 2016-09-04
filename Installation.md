@@ -39,3 +39,11 @@ return array(
 
 If you want to store any other configs you can use the config.yml file. Any global configs like Base URL, etc.
 
+##Basics
+
+### Adding new PHP files
+
+All the php files and classes in the framework works with a manifest and a custom class loader. This means that you dont have to write include / require statements to add any classes in. 
+
+Once you make your classes you have to rebuild the class manifest, this is done by adding regenerate=1 as a get param. *EG: http://mysite.com?regenerate=1*
+
