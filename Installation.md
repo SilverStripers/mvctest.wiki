@@ -47,3 +47,8 @@ All the php files and classes in the framework works with a manifest and a custo
 
 Once you make your classes you have to rebuild the class manifest, this is done by adding regenerate=1 as a get param. *EG: http://mysite.com?regenerate=1*
 
+### Scaffolding the database 
+
+If you want to scaffold the database (add / change database fields), you will have to run the build controller. Define the model objects, and run http://mysite.com/build?regenerate=1
+
+ 
