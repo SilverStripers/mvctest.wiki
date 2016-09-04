@@ -26,6 +26,6 @@ Your template files to render contents are written in liquid template language, 
 
 The framework keeps manifest caches of the classes in order to load them on the application run. After you define any classes you may want to make sure to call the application with a param named build 
 
-http://mysite.com?build
+http://mysite.com?regenerate=1
 
 When the framework see the build variable it will update all its caches, and you do not have to worry about requiring / including your PHP files. 
